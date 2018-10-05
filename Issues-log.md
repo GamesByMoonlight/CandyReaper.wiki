@@ -1,5 +1,5 @@
 # Log issues related to the project here.  
-As far as I know, this is anonymous, so don't be shy!
+It's possible to know who wrote what, so nothing personal!!
 
 ## The Project Itself
 
