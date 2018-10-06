@@ -5,6 +5,8 @@ It's possible to know who wrote what, so nothing personal!!
 
 ## Unreal
 
+On Mac was getting "Unreal Editor quit unexpectedly" - issue seems to happen when launching Editor from a shortcut, not when launching from the Epic Games launcher.
+
 ## Github
 Unreal wants an empty project to make the initial project, but github wants an empty folder to make the initial repo.  I'm not exactly sure what I buggered up here, seems there should be an easier way.
 
