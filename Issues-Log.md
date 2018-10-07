@@ -7,6 +7,8 @@ It's possible to know who wrote what, so nothing personal!!
 
 On Mac was getting "Unreal Editor quit unexpectedly" - issue seems to happen when launching Editor from a shortcut, not when launching from the Epic Games launcher.
 
+All development should be done in a local developer folder to help satisfy conflicts that come from working on the same blueprints.  We might have to worry about doing more PR's to keep the project up to date.
+
 ## Github
 Unreal wants an empty project to make the initial project, but github wants an empty folder to make the initial repo.  I'm not exactly sure what I buggered up here, seems there should be an easier way.
 
