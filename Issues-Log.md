@@ -19,3 +19,7 @@ GIT LFS (large file storage) seems to be a good tool for managing large files (s
 ## Sourcetree
 
 Pulling from LFS with SourceTree requires using the console to link things up properly.
+
+## Slack
+
+You can @ people from a channel to invite them.
