@@ -9,6 +9,10 @@ On Mac was getting "Unreal Editor quit unexpectedly" - issue seems to happen whe
 
 All development should be done in a local developer folder to help satisfy conflicts that come from working on the same blueprints.  We might have to worry about doing more PR's to keep the project up to date.
 
+There's a lot of "various versions" of stuff floating around, and it's on you to update those things.  Unity seems like it does that all for you.  C++ 
+
+On Mac - had to have the command line tools for Xcode, and configure Xcode to use those rules.
+
 ## Github
 Unreal wants an empty project to make the initial project, but github wants an empty folder to make the initial repo.  I'm not exactly sure what I buggered up here, seems there should be an easier way.
 
